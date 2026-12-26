@@ -1,9 +1,0 @@
-// The logo: gold letters. The second I runs taller than the rest, for the brightest star.
-const S=x=>`M${x+112} 8H${x+30}a26 26 0 0 0 0 52H${x+86}a26 26 0 0 1 0 52H${x+4}`;
-export const logo=(color='#f3b72f')=>`<svg viewBox="0 0 708 120" role="img" aria-label="Sirius"><g fill="none" stroke="${color}" stroke-width="18"><path d="${S(0)}M168 0V120M232 120V8H312a29 29 0 0 1 0 58H232M296 66L344 118M401 -34V120M466 0V70a42 42 0 0 0 42 42H512a42 42 0 0 0 42-42V0${S(592)}"/></g></svg>`;
-// Lines on the opening screen: two sets of nested turns that together trace the S in the logo
-const lane=(x,y,r,c,w)=>`<path pathLength="1" stroke="${c}" stroke-width="${w}" d="M0 ${y}H${x-r}A${r} ${r} 0 0 0 ${x} ${y-r}V0" style="animation-delay:${(x/2600).toFixed(2)}s"/>`;
-export const lanes=k=>`<svg class="lanes ${k}" viewBox="0 0 450 830" aria-hidden="true">${[[0,'#c9c9cf',2],[1,'#c9c9cf',2],[2,'#4a1fa3',2.5],[3,'#4a1fa3',2.5],[4,'#eeb02c',9],[5,'#4a1fa3',2.5],[6,'#4a1fa3',2.5]].map(([i,c,w])=>lane(66+i*46,424+i*46,40+i*46,c,w)).join('')}${lane(412,770,386,'#4a1fa3',20)}</svg>`;
-const ic=d=>`<svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
-export const icons=[ic('<rect x="4" y="6" width="32" height="28" rx="6"/><path d="M12 26V20M20 26V13M28 26V17"/>'),ic('<path d="M6 17a14 14 0 0 1 25-5l3 3M34 7v8h-8M34 23a14 14 0 0 1-25 5l-3-3M6 33v-8h8"/>'),ic('<path d="M5 5V29a6 6 0 0 0 6 6H35"/><path d="M12 26L19 18 25 22 35 9"/>'),ic('<path d="M14 11L5 20l9 9M26 11l9 9-9 9M22.500 7l-5 26"/>')];
-export const chev=`<svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l6 6 6-6"/></svg>`;
